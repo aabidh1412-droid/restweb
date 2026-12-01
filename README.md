@@ -550,12 +550,11 @@ body {
     }
 }
 
-
+```
 ## OUTPUT:
-c:\Users\Admin\OneDrive\Pictures\Screenshots\Screenshot 2026-12-01 190906.png
-c:\Users\Admin\OneDrive\Pictures\Screenshots\Screenshot 2026-12-01 190931.png
-c:\Users\Admin\OneDrive\Pictures\Screenshots\Screenshot 2026-12-01 191010.png
-c:\Users\Admin\OneDrive\Pictures\Screenshots\Screenshot 2026-12-01 191029.png
-
+![alt text](<Screenshot 2026-12-01 190906.png>)
+![alt text](<Screenshot 2026-12-01 190931.png>)
+![alt text](<Screenshot 2026-12-01 191010.png>)
+![alt text](<Screenshot 2026-12-01 191029.png>)
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
